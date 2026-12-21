@@ -2,9 +2,12 @@
   "name": "ui-automation",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+ "scripts": {
+  "test": "playwright test",
+  "test:chromium": "playwright test --project=chromium",
+  "test:firefox": "playwright test --project=firefox",
+  "report": "playwright show-report"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
